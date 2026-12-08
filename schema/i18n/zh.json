@@ -1,0 +1,6 @@
+{
+  "plugin.xmpp.name": "XMPP",
+  "plugin.xmpp.description": "使用服务器上的 sendxmpp 客户端发送 XMPP 消息。",
+  "plugin.xmpp.access.recipient": "收件人 JID",
+  "plugin.xmpp.access.recipient.help": "在主机上以 Certimate 服务账号配置 sendxmpp。默认命令使用 TLS。"
+}
