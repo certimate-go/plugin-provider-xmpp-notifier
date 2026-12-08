@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "xmpp",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "recipient",
+        "valueType": "text",
+        "labelKey": "plugin.xmpp.access.recipient",
+        "required": true,
+        "extraKey": "plugin.xmpp.access.recipient.help"
+      }
+    ]
+  }
+}

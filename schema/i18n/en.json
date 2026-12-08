@@ -1,0 +1,6 @@
+{
+  "plugin.xmpp.name": "XMPP",
+  "plugin.xmpp.description": "Send XMPP messages via the server’s sendxmpp client.",
+  "plugin.xmpp.access.recipient": "Recipient JID",
+  "plugin.xmpp.access.recipient.help": "Configure sendxmpp on the host under the Certimate service account. The default command uses TLS."
+}

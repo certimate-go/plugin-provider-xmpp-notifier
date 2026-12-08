@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "xmpp",
+  "binary": "xmpp.exe",
+  "capability": "notify",
+  "description": "Send XMPP messages via the server’s sendxmpp client.",
+  "display_name_key": "plugin.xmpp.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "xmpp",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}
